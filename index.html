@@ -3,8 +3,45 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Austin Car Key Emergency Locksmith – Fast mobile car key replacement, push-to-start programming, ignition repair, car lockouts & residential locksmith services in Austin, TX. Available 24/7.">
-<title>Austin Car Key & Emergency Locksmith | 24/7 Mobile Locksmith Austin, TX</title>
+<meta name="description" content="Fast car key replacement in Austin TX. Locked out or lost your keys? Our mobile auto locksmith comes to you 24/7. Call now for immediate service and upfront pricing.">
+<title>Car Key Replacement Austin TX | 24/7 Mobile Auto Locksmith</title>
+
+<!-- LocalBusiness Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Austin Car Key Emergency Locksmith",
+  "description": "24/7 mobile auto locksmith providing car key replacement, emergency lockout service, and ignition repair in Austin TX",
+  "telephone": "(512) 547-6805",
+  "url": "https://austincarkey.com",
+  "serviceType": "Auto locksmith",
+  "areaServed": {
+    "@type": "City",
+    "name": "Austin TX"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3909 N Interstate Hwy 35 Ste C-5",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78722"
+  },
+  "hoursAvailable": "24/7",
+  "openingHours": "Mo-Su 00:00-23:59",
+  "priceRange": "$$",
+  "paymentAccepted": ["Cash", "Credit Card"],
+  "servicesOffered": [
+    "Car Key Replacement",
+    "Emergency Lockout Service",
+    "Ignition Repair",
+    "Push-to-Start Key Programming",
+    "Smart Key Replacement",
+    "Mobile Locksmith Service"
+  ]
+}
+</script>
+<link rel="icon" type="image/x-icon" href="assets/images/logo.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
@@ -72,12 +109,9 @@
     padding: 0.6rem 0;
   }
   .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-  .nav-logo { display: flex; align-items: center; gap: 0.7rem; }
-  .nav-logo-icon { width: 40px; height: 40px; background: var(--gold); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-  .nav-logo-icon svg { width: 22px; height: 22px; fill: var(--dark); }
-  .nav-logo-text { line-height: 1.2; }
-  .nav-logo-text strong { display: block; font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.06em; font-size: 1.15rem; color: var(--text); }
-  .nav-logo-text span { font-size: 0.72rem; color: var(--gold); font-weight: 500; letter-spacing: 0.05em; }
+  .nav-logo { display: flex; align-items: center; }
+  .nav-logo-icon { height: 48px; display: block; flex-shrink: 0; }
+  .nav-logo-icon img { width: auto; height: 150%; object-fit: contain; display: block; }
   nav { display: flex; align-items: center; gap: 0.25rem; }
   nav a { padding: 0.5rem 0.9rem; border-radius: 6px; font-size: 0.93rem; font-weight: 500; color: #444a58; transition: color var(--transition), background var(--transition); position: relative; }
   nav a:hover { color: var(--text); background: var(--dark3); }
@@ -162,6 +196,55 @@
   .hero-card-icon svg { width: 20px; height: 20px; fill: var(--gold); }
   .hero-card h4 { font-family: 'DM Sans', sans-serif; font-size: 0.92rem; font-weight: 600; color: var(--text); margin-bottom: 0.2rem; }
   .hero-card p { font-size: 0.83rem; margin: 0; }
+
+  /* Hero Phone Number & Trust */
+  .hero-phone-large { margin: 1.5rem 0 2rem; }
+  .phone-number-main { 
+    font-family: 'Bebas Neue', sans-serif; 
+    font-size: clamp(2.5rem, 5vw, 3.5rem); 
+    color: var(--gold); 
+    letter-spacing: 0.05em; 
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    padding: 1rem;
+    background: var(--gold-dim);
+    border: 2px solid var(--gold);
+    border-radius: 12px;
+    transition: all var(--transition);
+  }
+  .phone-number-main:hover { 
+    background: var(--gold); 
+    color: var(--dark);
+    transform: scale(1.02);
+    box-shadow: 0 8px 30px rgba(184,134,11,0.3);
+  }
+  .btn-call-now {
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+    font-size: 1.1rem;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(184,134,11,0.3);
+  }
+  .btn-call-now:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(184,134,11,0.4);
+  }
+  .hero-trust {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: 2rem;
+  }
+  .hero-trust .trust-item {
+    font-size: 1rem;
+    color: var(--text);
+    font-weight: 500;
+  }
+  .hero-trust .trust-item strong {
+    color: var(--gold);
+    margin-right: 0.5rem;
+  }
 
   /* ══════════════════════════════════════
      TRUST BAR
@@ -339,6 +422,44 @@
   .back-top:hover { background: var(--gold-light); transform: translateY(-3px); }
 
   /* ══════════════════════════════════════
+     FLOATING CALL BUTTON
+  ══════════════════════════════════════ */
+  .floating-call {
+    position: fixed;
+    bottom: 2rem;
+    left: 2rem;
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+    color: var(--dark);
+    border: none;
+    border-radius: 50px;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    z-index: 1000;
+    box-shadow: 0 8px 32px rgba(184,134,11,0.4);
+    transition: all var(--transition);
+    text-decoration: none;
+  }
+  .floating-call:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(184,134,11,0.5);
+    background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 100%);
+  }
+  .floating-call svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--dark);
+  }
+  .floating-call span {
+    white-space: nowrap;
+  }
+
+  /* ══════════════════════════════════════
      RESPONSIVE
   ══════════════════════════════════════ */
   @media (max-width: 1024px) {
@@ -354,6 +475,10 @@
     .hamburger { display: flex; }
     .hero-cards { flex-direction: column; }
     .hero-card { flex: 1 1 100%; }
+    .phone-number-main { font-size: 2rem; padding: 0.8rem; }
+    .btn-call-now { font-size: 1rem; padding: 0.9rem 1.5rem; }
+    .hero-trust { gap: 0.6rem; margin-top: 1.5rem; }
+    .hero-trust .trust-item { font-size: 0.9rem; }
     .form-row { grid-template-columns: 1fr; }
     .about-values { grid-template-columns: 1fr; }
     .footer-grid { grid-template-columns: 1fr; }
@@ -362,6 +487,22 @@
     .cta-banner { padding: 2.5rem 1.5rem; }
     .hero-stats { gap: 1.5rem; }
     .trust-inner { gap: 1rem; }
+    .floating-call {
+      bottom: 1rem;
+      left: 1rem;
+      width: 56px;
+      height: 56px;
+      padding: 0;
+      border-radius: 50%;
+      justify-content: center;
+    }
+    .floating-call span {
+      display: none;
+    }
+    .floating-call svg {
+      width: 24px;
+      height: 24px;
+    }
   }
   @media (max-width: 480px) {
     .container { padding: 0 1rem; }
@@ -374,6 +515,70 @@
   .pricing-note { background: var(--dark3); border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0; padding: 1rem 1.2rem; margin-top: 1.2rem; }
   .pricing-note p { font-size: 0.87rem; color: var(--muted); margin: 0; }
   .pricing-note strong { color: var(--text); }
+
+  /* ══════════════════════════════════════
+     REVIEWS
+  ══════════════════════════════════════ */
+  .reviews-header { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 3rem; }
+  .rating-summary { display: flex; align-items: center; gap: 1.5rem; background: #fff; border: 1px solid #e0e4ef; border-radius: 16px; padding: 1.4rem 2rem; box-shadow: var(--shadow); }
+  .rating-big { text-align: center; }
+  .rating-big strong { display: block; font-family: 'Bebas Neue', sans-serif; font-size: 3.5rem; color: var(--gold); line-height: 1; }
+  .rating-big span { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
+  .rating-stars { display: flex; gap: 3px; margin: 0.3rem 0; }
+  .rating-stars svg { width: 18px; height: 18px; fill: #F59E0B; }
+  .rating-stars svg.half { fill: url(#half-star); }
+  .rating-divider { width: 1px; height: 50px; background: #e0e4ef; }
+  .rating-breakdown { display: flex; flex-direction: column; gap: 0.45rem; }
+  .rating-bar-row { display: flex; align-items: center; gap: 0.6rem; }
+  .rating-bar-row span { font-size: 0.78rem; color: var(--muted); width: 10px; text-align: right; flex-shrink: 0; }
+  .rating-bar-track { width: 120px; height: 6px; background: #eef0f5; border-radius: 99px; overflow: hidden; }
+  .rating-bar-fill { height: 100%; background: #F59E0B; border-radius: 99px; }
+  .rating-bar-count { font-size: 0.75rem; color: var(--muted); width: 16px; }
+
+  .reviews-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.4rem; }
+  .review-card { background: #fff; border: 1px solid #e0e4ef; border-radius: 14px; padding: 1.6rem; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 1rem; transition: all var(--transition); }
+  .review-card:hover { border-color: var(--gold); transform: translateY(-3px); box-shadow: 0 8px 30px rgba(0,0,0,0.1); }
+  .review-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+  .reviewer-info { display: flex; align-items: center; gap: 0.75rem; }
+  .reviewer-avatar { width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 1.2rem; color: #fff; flex-shrink: 0; }
+  .reviewer-name { font-size: 0.93rem; font-weight: 600; color: var(--text); display: block; }
+  .reviewer-date { font-size: 0.78rem; color: var(--muted); }
+  .review-source { display: flex; align-items: center; gap: 0.3rem; font-size: 0.75rem; color: var(--muted); font-weight: 500; }
+  .review-source svg { width: 14px; height: 14px; }
+  .review-stars { display: flex; gap: 2px; }
+  .review-stars svg { width: 15px; height: 15px; fill: #F59E0B; }
+  .review-text { font-size: 0.88rem; color: var(--muted); line-height: 1.7; flex: 1; }
+  .review-service-tag { display: inline-block; background: var(--gold-dim); color: var(--gold); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; padding: 0.2rem 0.65rem; border-radius: 99px; border: 1px solid var(--border); }
+  .reviews-cta { text-align: center; margin-top: 2.5rem; }
+  .reviews-cta p { margin-bottom: 1rem; }
+
+  /* ══════════════════════════════════════
+     COUPONS
+  ══════════════════════════════════════ */
+  .coupons-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+  .coupon-card { background: #fff; border: 2px dashed #e0e4ef; border-radius: 16px; overflow: hidden; transition: all var(--transition); box-shadow: var(--shadow); }
+  .coupon-card:hover { border-color: var(--gold); transform: translateY(-4px); box-shadow: 0 12px 35px rgba(0,0,0,0.1); }
+  .coupon-header { background: linear-gradient(135deg, #1A1D24 0%, #2e3444 100%); padding: 1.5rem; display: flex; align-items: center; gap: 1rem; }
+  .coupon-header.gold-header { background: linear-gradient(135deg, var(--gold) 0%, #D4A017 100%); }
+  .coupon-icon { width: 48px; height: 48px; background: rgba(255,255,255,0.15); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .coupon-icon svg { width: 24px; height: 24px; fill: #fff; }
+  .coupon-header-text strong { display: block; font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; letter-spacing: 0.05em; color: #fff; line-height: 1.1; }
+  .coupon-header-text span { font-size: 0.78rem; color: rgba(255,255,255,0.75); font-weight: 500; }
+  .coupon-body { padding: 1.4rem 1.6rem; }
+  .coupon-body h3 { font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 600; color: var(--text); margin-bottom: 0.4rem; }
+  .coupon-body p { font-size: 0.85rem; color: var(--muted); margin-bottom: 1rem; }
+  .coupon-separator { display: flex; align-items: center; gap: 0; margin: 1rem -1.6rem; position: relative; }
+  .coupon-separator::before { content:''; flex: 1; height: 1px; background: #e0e4ef; }
+  .coupon-separator::after { content:''; flex: 1; height: 1px; background: #e0e4ef; }
+  .coupon-notch { width: 20px; height: 20px; border-radius: 50%; background: #f5f6f8; border: 1px solid #e0e4ef; flex-shrink: 0; }
+  .coupon-code-row { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; margin-top: 0.8rem; }
+  .coupon-code { font-family: 'DM Sans', sans-serif; font-size: 1.1rem; font-weight: 700; color: var(--gold); letter-spacing: 0.12em; background: var(--gold-dim); border: 1.5px dashed var(--gold); border-radius: 6px; padding: 0.45rem 0.9rem; }
+  .coupon-copy-btn { background: var(--dark3); border: none; border-radius: 6px; padding: 0.45rem 0.8rem; font-size: 0.78rem; font-weight: 600; color: var(--muted); cursor: pointer; transition: all var(--transition); display: flex; align-items: center; gap: 0.3rem; }
+  .coupon-copy-btn:hover { background: var(--gold-dim); color: var(--gold); }
+  .coupon-copy-btn svg { width: 13px; height: 13px; fill: currentColor; }
+  .coupon-terms { font-size: 0.72rem; color: var(--muted); margin-top: 0.75rem; opacity: 0.8; }
+  .coupon-expires { display: flex; align-items: center; gap: 0.35rem; font-size: 0.75rem; color: var(--muted); font-weight: 500; margin-top: 0.5rem; }
+  .coupon-expires svg { width: 13px; height: 13px; fill: var(--gold); }
 </style>
 </head>
 <body>
@@ -386,11 +591,7 @@
     <div class="nav-inner">
       <a href="#home" class="nav-logo">
         <div class="nav-logo-icon">
-          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.65 10A5.99 5.99 0 0 0 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6a5.99 5.99 0 0 0 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>
-        </div>
-        <div class="nav-logo-text">
-          <strong>Austin Car Key</strong>
-          <span>Emergency Locksmith</span>
+          <img src="assets/images/logo.webp" alt="Austin Car Key logo">
         </div>
       </a>
 
@@ -421,6 +622,14 @@
               <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
               Residential Locksmith
             </a>
+            <a href="#reviews">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              Customer Reviews
+            </a>
+            <a href="#coupons">
+              <svg viewBox="0 0 24 24"><path d="M20 12c0-1.1.9-2 2-2V6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v4c1.1 0 2 .9 2 2s-.9 2-2 2v4c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2v-4c-1.1 0-2-.9-2-2zm-2-1.46V18H6V6h12v4.54z"/></svg>
+              Coupons & Offers
+            </a>
           </div>
         </div>
         <a href="#about">About</a>
@@ -448,6 +657,8 @@
   <a href="#ignition" class="mobile-nav-link">Ignition Repair</a>
   <a href="#lockout" class="mobile-nav-link">Car Lockout Service</a>
   <a href="#residential" class="mobile-nav-link">Residential Locksmith</a>
+  <a href="#reviews" class="mobile-nav-link">Customer Reviews</a>
+  <a href="#coupons" class="mobile-nav-link">Coupons & Offers</a>
   <a href="#about" class="mobile-nav-link">About</a>
   <a href="#contact" class="mobile-nav-link">Contact Us</a>
   <a href="tel:5125476805" class="mobile-phone">📞 (512) 547-6805</a>
@@ -466,19 +677,27 @@
           <span class="hero-badge-dot"></span>
           <span>Available 24/7 – Real Person Answers</span>
         </div>
-        <h1 class="hero-title">Mobile Car Key <em>&</em> Emergency Locksmith<br><em>Austin, TX</em></h1>
-        <p class="hero-desc">When you need a locksmith in Austin, you don't want to call three different numbers or wonder who is actually coming. You want someone who answers the phone, gives you clear information, and solves the problem professionally.</p>
-        <div class="hero-actions">
-          <a href="tel:5125476805" class="btn">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-            Call (512) 547-6805
-          </a>
-          <a href="#services" class="btn btn-outline">Our Services</a>
+        <h1 class="hero-title">Car Key Replacement Austin TX – <em>Fast Mobile Service</em></h1>
+        <p class="hero-desc">Technician On The Way In Minutes<br>Upfront Pricing Before We Start<br>24/7 Mobile Auto Locksmith Austin</p>
+        
+        <!-- Large Phone Number -->
+        <div class="hero-phone-large">
+          <a href="tel:5125476805" class="phone-number-main">(512) 547-6805</a>
         </div>
-        <div class="hero-stats">
-          <div class="stat"><strong>24/7</strong><span>Emergency Service</span></div>
-          <div class="stat"><strong>20-30</strong><span>Min Avg Arrival</span></div>
-          <div class="stat"><strong>Same<br>Day</strong><span>Key Replacement</span></div>
+        
+        <!-- Call Now Button -->
+        <div class="hero-actions">
+          <a href="tel:5125476805" class="btn btn-call-now">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            Call Now - Emergency Service
+          </a>
+        </div>
+        
+        <!-- Trust Indicators -->
+        <div class="hero-trust">
+          <div class="trust-item"><strong>✓ Serving Austin TX</strong></div>
+          <div class="trust-item"><strong>✓ 24/7 Mobile Service</strong></div>
+          <div class="trust-item"><strong>✓ Upfront Pricing</strong></div>
         </div>
       </div>
       <div class="hero-right reveal">
@@ -506,6 +725,59 @@
           </div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST SECTION -->
+<section class="section section-alt" style="padding: 3rem 0;">
+  <div class="container">
+    <div class="trust-grid reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; text-align: center;">
+      
+      <!-- Google Reviews -->
+      <div class="trust-card">
+        <div class="trust-icon" style="background: var(--gold-dim); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+          <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: var(--gold);"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <h3 style="font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; color: var(--gold); margin-bottom: 0.5rem;">4.9/5 Stars</h3>
+        <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 0.5rem;">Google Reviews</p>
+        <div style="display: flex; justify-content: center; gap: 2px; margin-bottom: 0.5rem;">
+          <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p style="font-size: 0.85rem; color: var(--muted);">150+ Happy Customers</p>
+      </div>
+
+      <!-- Licensed & Insured -->
+      <div class="trust-card">
+        <div class="trust-icon" style="background: var(--gold-dim); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+          <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: var(--gold);"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+        </div>
+        <h3 style="font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; color: var(--gold); margin-bottom: 0.5rem;">Licensed & Insured</h3>
+        <p style="font-size: 0.9rem; color: var(--muted);">Fully licensed and insured locksmith service for your peace of mind and protection.</p>
+      </div>
+
+      <!-- Serving Austin TX -->
+      <div class="trust-card">
+        <div class="trust-icon" style="background: var(--gold-dim); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+          <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: var(--gold);"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        </div>
+        <h3 style="font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; color: var(--gold); margin-bottom: 0.5rem;">Serving Austin TX</h3>
+        <p style="font-size: 0.9rem; color: var(--muted);">Local Austin locksmith serving all neighborhoods and surrounding areas.</p>
+      </div>
+
+      <!-- Fast Response Time -->
+      <div class="trust-card">
+        <div class="trust-icon" style="background: var(--gold-dim); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+          <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: var(--gold);"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+        </div>
+        <h3 style="font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; color: var(--gold); margin-bottom: 0.5rem;">15-30 Min Arrival</h3>
+        <p style="font-size: 0.9rem; color: var(--muted);">Fast emergency response time to get you back on the road quickly.</p>
+      </div>
+
     </div>
   </div>
 </section>
@@ -1031,6 +1303,415 @@
 </section>
 
 <!-- ═══════════════════════════════════════
+     REVIEWS
+═══════════════════════════════════════ -->
+<section class="section section-alt" id="reviews">
+  <div class="container">
+
+    <!-- SVG defs for half-star gradient -->
+    <svg width="0" height="0" style="position:absolute">
+      <defs>
+        <linearGradient id="half-star" x1="0" x2="100%" y1="0" y2="0">
+          <stop offset="50%" stop-color="#F59E0B"/>
+          <stop offset="50%" stop-color="#e0e4ef"/>
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <div class="reviews-header reveal">
+      <div>
+        <span class="tag">Customer Reviews</span>
+        <h2>What Austin Customers <span class="gold">Say About Us</span></h2>
+        <div class="divider"></div>
+        <p>Real reviews from real Austin drivers. We're proud of our reputation for fast, honest, professional service.</p>
+      </div>
+      <div class="rating-summary">
+        <div class="rating-big">
+          <strong>4.9</strong>
+          <div class="rating-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <span>Based on 120+ reviews</span>
+        </div>
+        <div class="rating-divider"></div>
+        <div class="rating-breakdown">
+          <div class="rating-bar-row"><span>5</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:88%"></div></div><span class="rating-bar-count">106</span></div>
+          <div class="rating-bar-row"><span>4</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:9%"></div></div><span class="rating-bar-count">11</span></div>
+          <div class="rating-bar-row"><span>3</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:2%"></div></div><span class="rating-bar-count">2</span></div>
+          <div class="rating-bar-row"><span>2</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:1%"></div></div><span class="rating-bar-count">1</span></div>
+          <div class="rating-bar-row"><span>1</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:0%"></div></div><span class="rating-bar-count">0</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar" style="background:#4F7CFF;">JM</div>
+            <div>
+              <span class="reviewer-name">Jessica M.</span>
+              <span class="reviewer-date">2 weeks ago</span>
+            </div>
+          </div>
+          <div class="review-source">
+            <svg viewBox="0 0 24 24" fill="#4285F4"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            Google
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"I locked my keys in the car at HEB on a Sunday evening and had no idea what to do. Called Austin Car Key and someone answered immediately. They were there in about 25 minutes and had my door open in no time. Super professional, no damage at all. Pricing was fair and they told me upfront."</p>
+        <span class="review-service-tag">Car Lockout</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar" style="background:#10B981;">DK</div>
+            <div>
+              <span class="reviewer-name">David K.</span>
+              <span class="reviewer-date">1 month ago</span>
+            </div>
+          </div>
+          <div class="review-source">
+            <svg viewBox="0 0 24 24" fill="#4285F4"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            Google
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"Lost my only Toyota key at Barton Springs and was completely stranded. This company came out in under 30 minutes on a Saturday. The tech had the right key in stock and programmed it on the spot. Saved me a ton compared to what the dealer quoted. Will definitely keep this number saved."</p>
+        <span class="review-service-tag">Lost Car Key Replacement</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar" style="background:#F59E0B;">SR</div>
+            <div>
+              <span class="reviewer-name">Sandra R.</span>
+              <span class="reviewer-date">3 weeks ago</span>
+            </div>
+          </div>
+          <div class="review-source">
+            <svg viewBox="0 0 24 24" fill="#4285F4"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            Google
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"My ignition key broke off inside the cylinder right before work. I panicked, found these guys online, and called. They were incredibly calm and helpful on the phone and showed up fast. They extracted the broken piece, repaired the ignition, and even cut me a new key — all at my apartment. Highly recommend."</p>
+        <span class="review-service-tag">Ignition Repair</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar" style="background:#8B5CF6;">MT</div>
+            <div>
+              <span class="reviewer-name">Marcus T.</span>
+              <span class="reviewer-date">1 month ago</span>
+            </div>
+          </div>
+          <div class="review-source">
+            <svg viewBox="0 0 24 24" fill="#4285F4"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            Google
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"Needed a push-to-start key replaced for my Nissan Rogue. The dealer wanted days and almost double the price. These guys came to my office in North Austin within 30 minutes, had the key in stock, and programmed everything on-site. Straightforward, professional, and they gave me the price before touching anything."</p>
+        <span class="review-service-tag">Push-to-Start Key</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar" style="background:#EF4444;">AL</div>
+            <div>
+              <span class="reviewer-name">Ashley L.</span>
+              <span class="reviewer-date">2 months ago</span>
+            </div>
+          </div>
+          <div class="review-source">
+            <svg viewBox="0 0 24 24" fill="#4285F4"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            Google
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"Had to get my apartment rekeyed after moving in and I was nervous about costs. Called Austin Car Key and they were upfront about everything. The tech arrived quickly, rekeyed all three locks, and even checked the deadbolt. Very polite and professional. Felt completely safe after he left."</p>
+        <span class="review-service-tag">Residential Rekey</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar" style="background:#0EA5E9;">RG</div>
+            <div>
+              <span class="reviewer-name">Robert G.</span>
+              <span class="reviewer-date">3 months ago</span>
+            </div>
+          </div>
+          <div class="review-source">
+            <svg viewBox="0 0 24 24" fill="#4285F4"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            Google
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"Called at 11 PM on a Tuesday because my car key got bent and then snapped. Thought I'd be waiting hours but they arrived in less than 30 minutes in South Austin. Very calm, very professional, didn't try to upsell me anything extra. Just got the job done right. This is the kind of service you don't forget."</p>
+        <span class="review-service-tag">Emergency Key Replacement</span>
+      </div>
+
+    </div>
+
+    <div class="reviews-cta reveal">
+      <p>Happy with our service? We'd love to hear from you!</p>
+      <a href="https://g.page/r/review" target="_blank" rel="noopener" class="btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        Leave Us a Google Review
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     COUPONS
+═══════════════════════════════════════ -->
+<section class="section" id="coupons">
+  <div class="container">
+    <div class="reveal" style="text-align:center;max-width:620px;margin:0 auto;">
+      <span class="tag">Special Offers</span>
+      <h2>Save with Our <span class="gold">Exclusive Coupons</span></h2>
+      <div class="divider" style="margin:1rem auto;"></div>
+      <p>Mention the coupon code when you call or show it to your technician on arrival. One coupon per service call. Cannot be combined with other offers.</p>
+    </div>
+
+    <div class="coupons-grid">
+
+      <!-- Coupon 1 -->
+      <div class="coupon-card reveal">
+        <div class="coupon-header">
+          <div class="coupon-icon">
+            <svg viewBox="0 0 24 24"><path d="M11 17H9V8l-3 3-1.42-1.42L10 4.16l5.42 5.42L14 11l-3-3v9zm4-1h2v1h-2v-1zm0-3h2v2h-2v-2zm0-3h2v2h-2V10zm0-3h2v1.5L17 9V7zm0-3h2v2h-2V4zm-1-2H4c-1.1 0-2 .9-2 2v17l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+          </div>
+          <div class="coupon-header-text">
+            <strong>$15 OFF</strong>
+            <span>Any Car Key Replacement</span>
+          </div>
+        </div>
+        <div class="coupon-body">
+          <h3>Car Key Replacement Discount</h3>
+          <p>Get $15 off any car key replacement service including lost key replacement, smart key programming, and push-to-start key creation.</p>
+          <div class="coupon-separator"><div class="coupon-notch"></div></div>
+          <div class="coupon-code-row">
+            <span class="coupon-code" id="code1">KEY15OFF</span>
+            <button class="coupon-copy-btn" onclick="copyCode('code1', this)">
+              <svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+              Copy
+            </button>
+          </div>
+          <div class="coupon-expires">
+            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+            Valid through December 31, 2025
+          </div>
+          <p class="coupon-terms">Min. service value $75. Valid in Austin & surrounding areas. Not valid with other offers.</p>
+        </div>
+      </div>
+
+      <!-- Coupon 2 -->
+      <div class="coupon-card reveal">
+        <div class="coupon-header gold-header">
+          <div class="coupon-icon">
+            <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+          </div>
+          <div class="coupon-header-text">
+            <strong>FREE Unlock</strong>
+            <span>With Any Key Service</span>
+          </div>
+        </div>
+        <div class="coupon-body">
+          <h3>Free Car Unlock with Key Service</h3>
+          <p>Locked out AND need a new key? We'll waive the car lockout fee when you combine it with any key replacement or programming service.</p>
+          <div class="coupon-separator"><div class="coupon-notch"></div></div>
+          <div class="coupon-code-row">
+            <span class="coupon-code" id="code2">FREEUNLOCK</span>
+            <button class="coupon-copy-btn" onclick="copyCode('code2', this)">
+              <svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+              Copy
+            </button>
+          </div>
+          <div class="coupon-expires">
+            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+            Valid through December 31, 2025
+          </div>
+          <p class="coupon-terms">Lockout fee waived when combined with key replacement or programming ($75+ value). One per customer.</p>
+        </div>
+      </div>
+
+      <!-- Coupon 3 -->
+      <div class="coupon-card reveal">
+        <div class="coupon-header">
+          <div class="coupon-icon">
+            <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          </div>
+          <div class="coupon-header-text">
+            <strong>10% OFF</strong>
+            <span>Residential Locksmith</span>
+          </div>
+        </div>
+        <div class="coupon-body">
+          <h3>Home Locksmith Discount</h3>
+          <p>Save 10% on any residential locksmith service — rekey, lock replacement, smart lock installation, or house lockout. New customers only.</p>
+          <div class="coupon-separator"><div class="coupon-notch"></div></div>
+          <div class="coupon-code-row">
+            <span class="coupon-code" id="code3">HOME10</span>
+            <button class="coupon-copy-btn" onclick="copyCode('code3', this)">
+              <svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+              Copy
+            </button>
+          </div>
+          <div class="coupon-expires">
+            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+            Valid through December 31, 2025
+          </div>
+          <p class="coupon-terms">New customers only. Min. service $60. Cannot be combined with other offers or discounts.</p>
+        </div>
+      </div>
+
+      <!-- Coupon 4 -->
+      <div class="coupon-card reveal">
+        <div class="coupon-header">
+          <div class="coupon-icon">
+            <svg viewBox="0 0 24 24"><path d="M16 9V7c0-2.21-1.79-4-4-4S8 4.79 8 7v2H6v13h12V9h-2zm-6-2c0-1.1.9-2 2-2s2 .9 2 2v2h-4V7zm5 10.73V20h-2v-2.27A2 2 0 0 1 12 14c0-1.1.9-2 2-2s2 .9 2 2a2 2 0 0 1-1 1.73z"/></svg>
+          </div>
+          <div class="coupon-header-text">
+            <strong>$20 OFF</strong>
+            <span>Ignition Repair / Replacement</span>
+          </div>
+        </div>
+        <div class="coupon-body">
+          <h3>Ignition Service Discount</h3>
+          <p>Save $20 on ignition repair or replacement service — including broken key extraction, ignition cylinder repair, and full ignition replacement.</p>
+          <div class="coupon-separator"><div class="coupon-notch"></div></div>
+          <div class="coupon-code-row">
+            <span class="coupon-code" id="code4">IGN20OFF</span>
+            <button class="coupon-copy-btn" onclick="copyCode('code4', this)">
+              <svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+              Copy
+            </button>
+          </div>
+          <div class="coupon-expires">
+            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+            Valid through December 31, 2025
+          </div>
+          <p class="coupon-terms">Min. service value $100. Valid in Austin, Round Rock, Cedar Park & Pflugerville areas only.</p>
+        </div>
+      </div>
+
+      <!-- Coupon 5 -->
+      <div class="coupon-card reveal">
+        <div class="coupon-header gold-header">
+          <div class="coupon-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+          </div>
+          <div class="coupon-header-text">
+            <strong>$10 OFF</strong>
+            <span>Emergency Lockout Service</span>
+          </div>
+        </div>
+        <div class="coupon-body">
+          <h3>Emergency Lockout Coupon</h3>
+          <p>Save $10 on any emergency car lockout service call. Valid 24/7, any day of the week — even nights and holidays.</p>
+          <div class="coupon-separator"><div class="coupon-notch"></div></div>
+          <div class="coupon-code-row">
+            <span class="coupon-code" id="code5">UNLOCK10</span>
+            <button class="coupon-copy-btn" onclick="copyCode('code5', this)">
+              <svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+              Copy
+            </button>
+          </div>
+          <div class="coupon-expires">
+            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+            Valid through December 31, 2025
+          </div>
+          <p class="coupon-terms">Valid on standard car lockout call only. Cannot be combined with other coupons or promotions.</p>
+        </div>
+      </div>
+
+      <!-- Coupon 6 – Referral -->
+      <div class="coupon-card reveal">
+        <div class="coupon-header">
+          <div class="coupon-icon">
+            <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          </div>
+          <div class="coupon-header-text">
+            <strong>$25 OFF</strong>
+            <span>Refer a Friend</span>
+          </div>
+        </div>
+        <div class="coupon-body">
+          <h3>Refer a Friend — Both Save!</h3>
+          <p>Refer a friend or family member to Austin Car Key Emergency Locksmith. When they use our service, you both receive $25 off your next service call.</p>
+          <div class="coupon-separator"><div class="coupon-notch"></div></div>
+          <div class="coupon-code-row">
+            <span class="coupon-code" id="code6">REFER25</span>
+            <button class="coupon-copy-btn" onclick="copyCode('code6', this)">
+              <svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+              Copy
+            </button>
+          </div>
+          <div class="coupon-expires">
+            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+            No expiration — ongoing offer
+          </div>
+          <p class="coupon-terms">Both the referrer and the new customer must mention code at time of service. Min. service $80. One referral discount per customer per month.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
      FAQ
 ═══════════════════════════════════════ -->
 <section class="section section-alt">
@@ -1079,7 +1760,15 @@
       </div>
       <div class="faq-item reveal">
         <button class="faq-question">Do you give price before starting work?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M19 13H13v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg></span></button>
-        <div class="faq-answer"><div class="faq-answer-inner">Always. If we can quote over the phone, we will. If we need to see the vehicle first, we provide clear pricing on site before beginning. No surprises and no hidden charges.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">Yes. Clear pricing is always provided before any work begins so you know exactly what to expect.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question">What if I lost all my car keys?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M19 13H13v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">If all car keys are lost, a new key can often be created and programmed on-site depending on the vehicle type. Mobile service is available across Austin.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question">Do you help with house lockouts?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M19 13H13v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Yes. If you're locked out of your home, apartment, or rental property, fast entry service is available. Rekey or lock replacement can also be done if needed.</div></div>
       </div>
       <div class="faq-item reveal">
         <button class="faq-question">Why do customers choose you instead of the dealership?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M19 13H13v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg></span></button>
@@ -1163,10 +1852,6 @@
           </select>
         </div>
         <div class="form-group">
-          <label for="vehicle">Vehicle (Year/Make/Model)</label>
-          <input type="text" id="vehicle" name="vehicle" placeholder="e.g. 2021 Toyota Camry">
-        </div>
-        <div class="form-group">
           <label for="message">Message</label>
           <textarea id="message" name="message" placeholder="Describe your situation..."></textarea>
         </div>
@@ -1185,8 +1870,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <div class="nav-logo" style="margin-bottom:0;">
-          <div class="nav-logo-icon"><svg viewBox="0 0 24 24"><path d="M12.65 10A5.99 5.99 0 0 0 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6a5.99 5.99 0 0 0 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg></div>
-          <div class="nav-logo-text"><strong style="color:#e8eaf0;">Austin Car Key</strong><span>Emergency Locksmith</span></div>
+          <div class="nav-logo-icon"><img src="assets/images/logo.webp" alt="Austin Car Key logo"></div>
         </div>
         <p>Fast mobile car key replacement, push-to-start programming, ignition repair, emergency lockouts & residential locksmith services across Austin, TX. Available 24/7.</p>
         <a href="tel:5125476805" style="color:var(--gold);font-weight:600;font-size:1.05rem;">(512) 547-6805</a>
@@ -1313,7 +1997,20 @@ function handleFormSubmit() {
   alert('Thank you for your message! For faster service, call us directly at (512) 547-6805.');
 }
 
-// ── SMOOTH SCROLL for anchor links
+// ── COPY COUPON CODE
+function copyCode(id, btn) {
+  const code = document.getElementById(id).textContent;
+  navigator.clipboard.writeText(code).then(() => {
+    const original = btn.innerHTML;
+    btn.innerHTML = '<svg viewBox="0 0 24 24" style="width:13px;height:13px;fill:currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Copied!';
+    btn.style.background = 'rgba(16,185,129,0.12)';
+    btn.style.color = '#10B981';
+    setTimeout(() => { btn.innerHTML = original; btn.style.background = ''; btn.style.color = ''; }, 2000);
+  }).catch(() => {
+    btn.textContent = '✓ Code: ' + code;
+    setTimeout(() => { btn.innerHTML = '<svg viewBox="0 0 24 24" style="width:13px;height:13px;fill:currentColor"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg> Copy'; }, 2000);
+  });
+}
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
     const target = document.querySelector(a.getAttribute('href'));
@@ -1324,5 +2021,14 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 });
 </script>
+
+<!-- Floating Call Button -->
+<a href="tel:512-547-6805" class="floating-call">
+  <svg viewBox="0 0 24 24">
+    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+  </svg>
+  <span>Call Now</span>
+</a>
+
 </body>
 </html>
