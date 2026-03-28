@@ -42,6 +42,10 @@
 }
 </script>
 <link rel="icon" type="image/x-icon" href="assets/images/logo.ico">
+<!-- Preload critical resources for LCP optimization -->
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" as="style">
+<link rel="preload" href="https://fonts.gstatic.com/s/dmsans/v14/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/bebasneue/v14/JTUSjIg69CK48gW7PXoo9Wdhyzbi.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
@@ -52,15 +56,46 @@
     --gold-dim: rgba(184,134,11,0.10);
     --dark: #FFFFFF;
     --dark2: #F5F6F8;
-    --dark3: #EEF0F4;
-    --dark4: #E4E7ED;
-    --text: #1A1D24;
-    --muted: #5A6070;
-    --border: rgba(184,134,11,0.22);
+    --dark3: #e8eaed;
+    --text: #1a1d24;
+    --muted: #6b7280;
+    --border: #e0e4ef;
+    --shadow: 0 2px 8px rgba(0,0,0,0.06);
+    --transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
     --radius: 8px;
-    --transition: 0.25s cubic-bezier(0.4,0,0.2,1);
-    --shadow: 0 2px 16px rgba(0,0,0,0.08);
   }
+
+  /* Critical CSS for LCP optimization - Hero section */
+  .hero-bg {
+    position: absolute; inset: 0; z-index: 0;
+    background: radial-gradient(ellipse 80% 60% at 70% 50%, rgba(184,134,11,0.07) 0%, transparent 70%),
+                radial-gradient(ellipse 50% 80% at 20% 80%, rgba(184,134,11,0.05) 0%, transparent 60%),
+                linear-gradient(160deg, #f0f4ff 0%, #fff8eb 50%, #ffffff 100%);
+  }
+  .hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .hero-title { color: var(--text); margin-bottom: 1.2rem; }
+  .hero-title em { color: var(--gold); font-style: normal; }
+  .hero-desc { font-size: 1.05rem; max-width: 480px; margin-bottom: 2rem; line-height: 1.75; }
+  .phone-number-main { 
+    font-family: 'Bebas Neue', sans-serif; 
+    font-size: clamp(2.5rem, 5vw, 3.5rem); 
+    color: var(--gold); 
+    text-decoration: none;
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background: var(--gold-dim);
+    border: 1px solid var(--gold);
+    border-radius: 12px;
+    transition: all var(--transition);
+  }
+  .btn-call-now {
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+    font-size: 1.1rem;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(184,134,11,0.3);
+  }
+
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; font-size: 16px; }
   body { background: var(--dark); color: var(--text); font-family: 'DM Sans', sans-serif; font-weight: 400; line-height: 1.65; overflow-x: hidden; }
@@ -587,6 +622,9 @@
   .coupon-expires { display: flex; align-items: center; gap: 0.35rem; font-size: 0.75rem; color: var(--muted); font-weight: 500; margin-top: 0.5rem; }
   .coupon-expires svg { width: 13px; height: 13px; fill: var(--gold); }
 </style>
+<!-- Performance optimizations -->
+<link rel="dns-prefetch" href="//www.google.com">
+<link rel="dns-prefetch" href="//maps.googleapis.com">
 </head>
 <body>
 
@@ -596,7 +634,7 @@
     <div class="nav-inner">
       <a href="#home" class="nav-logo">
         <div class="nav-logo-icon">
-          <img src="assets/images/logo.webp" alt="Austin Car Key logo">
+          <img src="assets/images/logo.webp" alt="Austin Car Key logo" loading="lazy" decoding="async" width="40" height="40">
         </div>
       </a>
 
@@ -2827,7 +2865,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <div class="nav-logo" style="margin-bottom:0;">
-          <div class="nav-logo-icon"><img src="assets/images/logo.webp" alt="Austin Emergency Mobile Locksmith logo"></div>
+          <div class="nav-logo-icon"><img src="assets/images/logo.webp" alt="Austin Emergency Mobile Locksmith logo" loading="lazy" decoding="async" width="40" height="40"></div>
         </div>
         <p>Austin Emergency Mobile Locksmith - Fast mobile car key replacement, push-to-start programming, ignition repair, car lockouts & residential locksmith services in Austin, TX. Available 24/7.</p>
         <a href="tel:5125476805" style="color:var(--gold);font-weight:600;font-size:1.05rem;">(512) 547-6805</a>
@@ -2884,7 +2922,7 @@
   <svg viewBox="0 0 24 24"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
 </button>
 
-<script>
+<script defer>
 // Navbar scroll
 const navbar = document.getElementById('navbar');
 window.addEventListener('scroll', () => {
