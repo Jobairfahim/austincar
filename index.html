@@ -162,7 +162,7 @@
     transition: opacity 0.2s ease, transform 0.2s ease; box-shadow: 0 16px 40px rgba(0,0,0,0.12);
     z-index: 100;
   }
-  .dropdown:hover .dropdown-menu, .dropdown.open .dropdown-menu { opacity: 1; pointer-events: all; transform: translateX(-50%) translateY(0); }
+  .dropdown:hover .dropdown-menu, .dropdown.open .dropdown-menu { opacity: 1; pointer-events: auto; transform: translateX(-50%) translateY(0); }
   .dropdown-menu a { display: flex; align-items: center; gap: 0.7rem; padding: 0.65rem 0.9rem; border-radius: 6px; font-size: 0.88rem; color: var(--muted); transition: all var(--transition); }
   .dropdown-menu a:hover { color: var(--gold); background: var(--gold-dim); }
   .dropdown-menu a svg { width: 16px; height: 16px; flex-shrink: 0; opacity: 0.7; }
@@ -184,7 +184,11 @@
   .mobile-menu.open { display: flex; }
   .mobile-menu a { display: block; padding: 0.9rem 1rem; border-radius: 8px; font-size: 1.05rem; font-weight: 500; color: var(--text); border-bottom: 1px solid #eef0f5; }
   .mobile-menu a:hover { color: var(--gold); background: var(--gold-dim); }
-  .mobile-menu .mobile-section-title { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); padding: 1rem 1rem 0.3rem; }
+  .mobile-menu .mobile-section-title { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); padding: 1rem 1rem 0.3rem; cursor: pointer; display: flex; align-items: center; justify-content: space-between; }
+  .mobile-menu .mobile-section-title.mobile-dropdown-toggle svg { transition: transform 0.3s; }
+  .mobile-menu .mobile-section-title.mobile-dropdown-toggle.open svg { transform: rotate(180deg); }
+  .mobile-services-dropdown { display: none; padding-left: 1rem; }
+  .mobile-services-dropdown.open { display: block; }
   .mobile-menu .mobile-phone { background: var(--gold); color: #fff; text-align: center; border-radius: 8px; margin-top: 1rem; font-weight: 700; padding: 1rem; font-size: 1.1rem; }
 
   
@@ -695,12 +699,16 @@
 <!-- Mobile Menu -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="#home" class="mobile-nav-link">Home</a>
-  <div class="mobile-section-title">Services</div>
-  <a href="#car-key" class="mobile-nav-link">Car Key Replacement</a>
-  <a href="#push-start" class="mobile-nav-link">Key Programming</a>
-  <a href="#ignition" class="mobile-nav-link">Ignition Repair</a>
-  <a href="#lockout" class="mobile-nav-link">Car Lockout Service</a>
-  <a href="#vehicles" class="mobile-nav-link">Vehicle Brands</a>
+  <div class="mobile-section-title mobile-dropdown-toggle">Services
+    <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: var(--gold); transition: transform 0.3s;"><path d="M7 10l5 5 5-5z"/></svg>
+  </div>
+  <div class="mobile-services-dropdown">
+    <a href="#car-key" class="mobile-nav-link">Car Key Replacement</a>
+    <a href="#push-start" class="mobile-nav-link">Key Programming</a>
+    <a href="#ignition" class="mobile-nav-link">Ignition Repair</a>
+    <a href="#lockout" class="mobile-nav-link">Car Lockout Service</a>
+    <a href="#residential" class="mobile-nav-link">Residential Locksmith</a>
+  </div>
   <a href="#reviews" class="mobile-nav-link">Customer Reviews</a>
   <a href="#coupons" class="mobile-nav-link">Coupons & Offers</a>
   <a href="#about" class="mobile-nav-link">About</a>
@@ -718,7 +726,7 @@
           <span class="hero-badge-dot"></span>
           <span>Available 24/7 – Real Person Answers</span>
         </div>
-        <h1 class="hero-title">Mobile Car Key & <em>24/7 Emergency Locksmith in Austin, TX</em></h1>
+        <h1 class="hero-title">Austin Car Key Emergency Locksmith</em></h1>
         <p class="hero-desc">When you need a locksmith in Austin, you don't want to call three different numbers or wonder who is actually coming. You want someone who answers the phone, gives you clear information, and solves the problem professionally.</p>
         <p class="hero-desc">Austin Car Key Emergency Locksmith provides fast, mobile locksmith service across Austin, Texas. We specialize in automotive locksmith services including car key replacement, push-to-start programming, ignition repair, and emergency vehicle access. We also provide residential locksmith services for homeowners who need rekeying, lock replacement, or security upgrades.</p>
         <p class="hero-desc">Our goal is simple: respond quickly, give clear pricing before starting work, and treat every customer with respect.</p>
@@ -2123,50 +2131,7 @@
   </div>
 </section>
 
-<!-- MIDDLE REVIEWS SECTION -->
-<section class="section" style="padding: 2rem 0; background: var(--dark);">
-  <div class="container">
-    <div class="reviews-mid-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
-      
-      <!-- Lauren Lehoux Mini Review -->
-      <div class="review-mini reveal" style="background: #fff; padding: 1.5rem; border-radius: 12px; box-shadow: var(--shadow);">
-        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
-          <div style="width: 40px; height: 40px; background: var(--gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--dark); font-weight: 700; font-size: 0.9rem;">LL</div>
-          <div>
-            <div style="font-weight: 600; color: var(--text);">Lauren Lehoux</div>
-            <div style="display: flex; gap: 2px;">
-              <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-            </div>
-          </div>
-        </div>
-        <p style="font-size: 0.9rem; color: var(--muted); line-height: 1.6; margin: 0;">"Literally a life saver! Came and helped us quickly, was super honest about what was going on. Got everything working and us on the road quickly!"</p>
-      </div>
 
-      <!-- Eric Hudnall Mini Review -->
-      <div class="review-mini reveal" style="background: #fff; padding: 1.5rem; border-radius: 12px; box-shadow: var(--shadow);">
-        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
-          <div style="width: 40px; height: 40px; background: var(--gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--dark); font-weight: 700; font-size: 0.9rem;">EH</div>
-          <div>
-            <div style="font-weight: 600; color: var(--text);">eric hudnall</div>
-            <div style="display: flex; gap: 2px;">
-              <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: #F59E0B;"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-            </div>
-          </div>
-        </div>
-        <p style="font-size: 0.9rem; color: var(--muted); line-height: 1.6; margin: 0;">"Absolutely fantastic! The ONLY locksmith that could do this work. Very fairly priced. A true credit to his craft."</p>
-      </div>
-
-    </div>
-  </div>
-</section>
 
 
 <section class="section" id="vehicles">
@@ -2947,7 +2912,62 @@ document.querySelectorAll('.mobile-nav-link').forEach(link => {
 });
 hamburger.addEventListener('keydown', e => { if (e.key === 'Enter') hamburger.click(); });
 
-// Dropdown mobile touch
+// Dropdown functionality - Desktop and Mobile
+document.querySelectorAll('.dropdown').forEach(dropdown => {
+  const dropdownLink = dropdown.querySelector('a');
+  const dropdownMenu = dropdown.querySelector('.dropdown-menu');
+  
+  // Handle dropdown toggle
+  function toggleDropdown(e) {
+    e.preventDefault();
+    
+    // Close all other dropdowns
+    document.querySelectorAll('.dropdown.open').forEach(d => {
+      if (d !== dropdown) d.classList.remove('open');
+    });
+    
+    // Toggle current dropdown
+    dropdown.classList.toggle('open');
+  }
+  
+  // Handle click on dropdown trigger
+  dropdownLink.addEventListener('click', toggleDropdown);
+  
+  // Handle keyboard navigation
+  dropdownLink.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      toggleDropdown(e);
+    }
+  });
+  
+  // Close dropdown when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!dropdown.contains(e.target)) {
+      dropdown.classList.remove('open');
+    }
+  });
+  
+  // Close dropdown on escape key
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      dropdown.classList.remove('open');
+    }
+  });
+});
+
+// Mobile services dropdown toggle
+const mobileDropdownToggle = document.querySelector('.mobile-dropdown-toggle');
+const mobileServicesDropdown = document.querySelector('.mobile-services-dropdown');
+
+if (mobileDropdownToggle && mobileServicesDropdown) {
+  mobileDropdownToggle.addEventListener('click', () => {
+    mobileDropdownToggle.classList.toggle('open');
+    mobileServicesDropdown.classList.toggle('open');
+  });
+}
+
+// Dropdown mobile touch (kept for backward compatibility)
 document.querySelectorAll('.dropdown').forEach(d => {
   d.querySelector('a').addEventListener('click', e => {
     if (window.innerWidth < 769) { e.preventDefault(); d.classList.toggle('open'); }
